@@ -1,0 +1,21 @@
+{
+  "id": "dsh-expert-panel",
+  "name": "DSH 专家团",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Cross-model expert panel for when the main model is stuck: parallel read-only evidence, a cross-review round, then an optional arbiter that issues a dispatch, under a hard step and time budget that always returns a verdict. Ships no default roster; configure the panel before first use."
+    },
+    {
+      "language": "zh-CN",
+      "content": "主力模型卡住时的跨模型专家团：并行只读取证 → 交叉互审 → 可选终裁并下发指派单，带硬性步数与时长收口契约，必定给出裁决；不预置阵容，首次使用需自行配置专家。"
+    }
+  ],
+  "support_versions": "[0.2.2-rc.1,0.3.0)",
+  "urls": {
+    "homepage": "https://veritaswiki.github.io/dsh-expert-panel/",
+    "repository": "https://github.com/veritaswiki/dsh-expert-panel",
+    "issues": "https://github.com/veritaswiki/dsh-expert-panel/issues"
+  },
+  "relationship": []
+}
