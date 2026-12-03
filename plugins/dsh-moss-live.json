@@ -1,0 +1,20 @@
+{
+  "id": "dsh-moss-live",
+  "name": "DSH MOSS Live",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Full-duplex voice for DeepSeek Harness: a phone button next to the composer opens a compact call panel powered by MOSS-Live. Listening, speech and interruptions stay in MOSS; requests go to the current session's agent (which may delegate to subagents) and answers are spoken back. Each call leaves a readable transcript."
+    },
+    {
+      "language": "zh-CN",
+      "content": "给 DeepSeek Harness 接上 MOSS-Live 全双工语音：点输入框旁的电话按钮打开紧凑通话面板，听、说、被打断都由 MOSS-Live 负责；需求交给当前会话的 agent（必要时再分给子代理），结果用语音说回来。每通电话留下可回看的文字记录。"
+    }
+  ],
+  "support_versions": ">=0.1.0",
+  "urls": {
+    "homepage": "https://github.com/HudsonHuang/dsh-moss-live",
+    "repository": "https://github.com/HudsonHuang/dsh-moss-live",
+    "issues": "https://github.com/HudsonHuang/dsh-moss-live/issues"
+  }
+}
