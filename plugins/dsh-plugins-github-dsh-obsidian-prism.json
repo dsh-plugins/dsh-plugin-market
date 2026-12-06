@@ -1,0 +1,21 @@
+{
+  "id": "github:daniei-chen/dsh-obsidian-prism",
+  "name": "Obsidian Prism (Native Harness Adaptation)",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "An Obsidian Prism theme adaptation for DeepSeek Harness with a light and dark interface, an animated horizon, a context bottle, and configurable appearance settings."
+    },
+    {
+      "language": "zh-CN",
+      "content": "Obsidian Prism 的 DeepSeek Harness 主题适配版，提供浅深色界面、动画地平线、上下文水瓶和可配置的外观设置。"
+    }
+  ],
+  "support_versions": "[0.2.2-rc.5,0.3.0)",
+  "urls": {
+    "homepage": "https://github.com/daniei-chen/dsh-obsidian-prism",
+    "repository": "https://github.com/daniei-chen/dsh-obsidian-prism",
+    "issues": "https://github.com/daniei-chen/dsh-obsidian-prism/issues"
+  },
+  "relationship": []
+}
