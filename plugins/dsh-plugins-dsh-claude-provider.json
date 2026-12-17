@@ -11,7 +11,7 @@
       "content": "新增专用的 Claude 提供商类型，提供 Anthropic Messages 表单、逐模型自适应思考开关、预算思考模型的思考 token 预算、分页的 Anthropic 模型探测并为已知 Claude 模型预填录制的容量参数，以及按路由设置的提示缓存时长与按请求分段混合的 5 分钟／1 小时缓存时长。"
     }
   ],
-  "support_versions": "[0.2.2-rc.2,0.3.0)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-claude-provider",
     "repository": "https://github.com/dsh-plugins/dsh-claude-provider",

@@ -1,0 +1,21 @@
+{
+  "id": "@dsh-plugin/dsh-inline-shell",
+  "name": "DSH Inline Shell",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Run a shell command from the conversation: a prompt starting with ! executes locally and its command and output enter the same conversation."
+    },
+    {
+      "language": "zh-CN",
+      "content": "行内 Shell（!）：在输入框发送以 ! 开头的消息，直接在当前对话工作区执行本地命令，并将命令及输出写入同一对话记录。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-inline-shell",
+    "repository": "https://github.com/dsh-plugins/dsh-inline-shell",
+    "issues": "https://github.com/dsh-plugins/dsh-inline-shell/issues"
+  },
+  "relationship": []
+}

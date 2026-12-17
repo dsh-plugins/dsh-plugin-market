@@ -1,0 +1,27 @@
+{
+  "id": "@dsh-prism/dsh-orchestrator",
+  "name": "DSH Orchestrator",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Coordinate Prism conversations, project planners, and task executors across workspaces with enforced tool permissions."
+    },
+    {
+      "language": "zh-CN",
+      "content": "棱镜任务编排：管理交互、规划和执行会话，约束工具权限并跨工作区派发任务。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-orchestrator",
+    "repository": "https://github.com/dsh-plugins/dsh-orchestrator",
+    "issues": "https://github.com/dsh-plugins/dsh-orchestrator/issues"
+  },
+  "relationship": [
+    {
+      "type": "dependency",
+      "id": "@dsh-prism/dsh-workspace-registry",
+      "versions": "^0.3.0"
+    }
+  ]
+}

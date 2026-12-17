@@ -11,17 +11,11 @@
       "content": "基于 DSH 驻留会话的 QQ 与 Discord 聊天桥接、GitHub PR/Issue 审查、本地混合记忆及 Skill 管理"
     }
   ],
-  "support_versions": "[0.1.5,)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-synapse",
     "repository": "https://github.com/dsh-plugins/dsh-synapse",
     "issues": "https://github.com/dsh-plugins/dsh-synapse/issues"
   },
-  "relationship": [
-    {
-      "type": "dependency",
-      "id": "@dsh-plugin/dsh-loader",
-      "versions": "^2.0.0-dev.41617773595"
-    }
-  ]
+  "relationship": []
 }

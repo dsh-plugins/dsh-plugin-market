@@ -1,0 +1,27 @@
+{
+  "id": "@dsh-prism/dsh-mesh-node",
+  "name": "DSH Mesh Node",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Authenticate peer devices and delegate Prism tasks over encrypted WebRTC DataChannels as remote DSH subagents."
+    },
+    {
+      "language": "zh-CN",
+      "content": "棱镜 Mesh 节点：认证对端设备并通过加密通道将远程 DSH 会话作为子代理执行，回传任务进度。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-mesh-node",
+    "repository": "https://github.com/dsh-plugins/dsh-mesh-node",
+    "issues": "https://github.com/dsh-plugins/dsh-mesh-node/issues"
+  },
+  "relationship": [
+    {
+      "type": "dependency",
+      "id": "@dsh-prism/dsh-orchestrator",
+      "versions": "^0.4.0"
+    }
+  ]
+}

@@ -11,17 +11,11 @@
       "content": "从原生子智能体列表打开 Codex、Claude Code 任务，在侧栏查看实时工具调用与中间输出，并在原生会话中继续发送消息。需启用对应的官方子智能体插件。"
     }
   ],
-  "support_versions": "[0.2.2-rc.3,0.2.3)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-subagent-panel",
     "repository": "https://github.com/dsh-plugins/dsh-subagent-panel",
     "issues": "https://github.com/dsh-plugins/dsh-subagent-panel/issues"
   },
-  "relationship": [
-    {
-      "type": "dependency",
-      "id": "@dsh-plugin/dsh-loader",
-      "versions": "^2.0.0-0"
-    }
-  ]
+  "relationship": []
 }

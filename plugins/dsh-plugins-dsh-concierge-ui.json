@@ -1,0 +1,27 @@
+{
+  "id": "@dsh-prism/dsh-concierge-ui",
+  "name": "DSH Concierge UI",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Configure Prism in the DSH web app, chat across projects, select layer models, and inspect delegated task cards."
+    },
+    {
+      "language": "zh-CN",
+      "content": "棱镜对话界面：在 DSH Web 应用中配置棱镜、跨项目对话、选择层级模型并查看折叠任务卡。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-concierge-ui",
+    "repository": "https://github.com/dsh-plugins/dsh-concierge-ui",
+    "issues": "https://github.com/dsh-plugins/dsh-concierge-ui/issues"
+  },
+  "relationship": [
+    {
+      "type": "dependency",
+      "id": "@dsh-prism/dsh-orchestrator",
+      "versions": "^0.4.0"
+    }
+  ]
+}

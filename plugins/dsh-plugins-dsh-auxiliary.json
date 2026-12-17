@@ -11,17 +11,11 @@
       "content": "DeepSeek Harness 辅助模型插件"
     }
   ],
-  "support_versions": "[0.1.5,)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-auxiliary",
     "repository": "https://github.com/dsh-plugins/dsh-auxiliary",
     "issues": "https://github.com/dsh-plugins/dsh-auxiliary/issues"
   },
-  "relationship": [
-    {
-      "type": "dependency",
-      "id": "@dsh-plugin/dsh-loader",
-      "versions": "^2.0.0-dev.43582745196"
-    }
-  ]
+  "relationship": []
 }

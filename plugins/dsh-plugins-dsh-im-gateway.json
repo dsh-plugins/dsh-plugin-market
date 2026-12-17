@@ -1,0 +1,27 @@
+{
+  "id": "@dsh-prism/dsh-im-gateway",
+  "name": "DSH IM Gateway",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Connect Prism to seven messaging channels for private conversations, proactive replies, and task status updates."
+    },
+    {
+      "language": "zh-CN",
+      "content": "棱镜即时消息网关：连接七种即时通讯渠道，将私聊映射到持久对话并投递主动回复与任务状态。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-im-gateway",
+    "repository": "https://github.com/dsh-plugins/dsh-im-gateway",
+    "issues": "https://github.com/dsh-plugins/dsh-im-gateway/issues"
+  },
+  "relationship": [
+    {
+      "type": "dependency",
+      "id": "@dsh-prism/dsh-orchestrator",
+      "versions": "^0.4.0"
+    }
+  ]
+}

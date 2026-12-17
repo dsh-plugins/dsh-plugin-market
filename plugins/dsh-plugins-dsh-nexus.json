@@ -1,0 +1,21 @@
+{
+  "id": "@dsh-plugin/dsh-nexus",
+  "name": "DSH Nexus",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Register locally installed Codex, Claude Code, and Antigravity CLIs as native DSH LLM providers with live model/effort discovery and full Standard & PTC tool support."
+    },
+    {
+      "language": "zh-CN",
+      "content": "将本地安装的 Codex、Claude Code 与 Antigravity CLI 接入 DSH 原生模型选择与推理体系，兼容标准模式、PTC 模式与全部 DSH 工具。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-nexus",
+    "repository": "https://github.com/dsh-plugins/dsh-nexus",
+    "issues": "https://github.com/dsh-plugins/dsh-nexus/issues"
+  },
+  "relationship": []
+}

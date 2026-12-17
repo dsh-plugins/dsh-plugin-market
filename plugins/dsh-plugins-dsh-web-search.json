@@ -11,17 +11,11 @@
       "content": "通过本机浏览器提供 browser_web_search 和 browser_web_fetch，支持搜索结果校验、纯文本或 Markdown 提取，以及可选的持久化浏览器会话。"
     }
   ],
-  "support_versions": "[0.1.5,)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-web-search",
     "repository": "https://github.com/dsh-plugins/dsh-web-search",
     "issues": "https://github.com/dsh-plugins/dsh-web-search/issues"
   },
-  "relationship": [
-    {
-      "type": "dependency",
-      "id": "@dsh-plugin/dsh-loader",
-      "versions": "^2.0.0-0"
-    }
-  ]
+  "relationship": []
 }

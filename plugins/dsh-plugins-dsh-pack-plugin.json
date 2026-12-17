@@ -1,0 +1,21 @@
+{
+  "id": "@dsh-plugin/dsh-pack-plugin",
+  "name": "DSH Pack Plugin",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Native .dspack bundle manager for DeepSeek Harness: export/import packs, switch multiple profiles, browse pack market, and configure workspaces."
+    },
+    {
+      "language": "zh-CN",
+      "content": "DSH 整合包（.dspack）插件 bundle：支持 .dspack 导出/导入、多 profile 切换、市场浏览与工作区配置。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-pack-plugin",
+    "repository": "https://github.com/dsh-plugins/dsh-pack-plugin",
+    "issues": "https://github.com/dsh-plugins/dsh-pack-plugin/issues"
+  },
+  "relationship": []
+}

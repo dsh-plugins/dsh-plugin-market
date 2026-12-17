@@ -12,7 +12,7 @@
         "content": "提供 enter_plan_mode 工具，并在中等或复杂任务上提醒 Agent 先规划；计划模式指引搬到对话尾部，进入或退出计划模式都不再重写已缓存的提示词前缀。"
       }
     ],
-    "support_versions": "[0.2.2-rc.2,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-agent-plan-entry",
       "repository": "https://github.com/dsh-plugins/dsh-agent-plan-entry",
@@ -60,19 +60,13 @@
         "content": "DeepSeek Harness 辅助模型插件"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-auxiliary",
       "repository": "https://github.com/dsh-plugins/dsh-auxiliary",
       "issues": "https://github.com/dsh-plugins/dsh-auxiliary/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.43582745196"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-better-sidebar-loader",
@@ -114,7 +108,7 @@
         "content": "新增专用的 Claude 提供商类型，提供 Anthropic Messages 表单、逐模型自适应思考开关、预算思考模型的思考 token 预算、分页的 Anthropic 模型探测并为已知 Claude 模型预填录制的容量参数，以及按路由设置的提示缓存时长与按请求分段混合的 5 分钟／1 小时缓存时长。"
       }
     ],
-    "support_versions": "[0.2.2-rc.2,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-claude-provider",
       "repository": "https://github.com/dsh-plugins/dsh-claude-provider",
@@ -153,6 +147,54 @@
         "versions": ">=0.14.0"
       }
     ]
+  },
+  {
+    "id": "@dsh-prism/dsh-concierge-ui",
+    "name": "DSH Concierge UI",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Configure Prism in the DSH web app, chat across projects, select layer models, and inspect delegated task cards."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜对话界面：在 DSH Web 应用中配置棱镜、跨项目对话、选择层级模型并查看折叠任务卡。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-concierge-ui",
+      "repository": "https://github.com/dsh-plugins/dsh-concierge-ui",
+      "issues": "https://github.com/dsh-plugins/dsh-concierge-ui/issues"
+    },
+    "relationship": [
+      {
+        "type": "dependency",
+        "id": "@dsh-prism/dsh-orchestrator",
+        "versions": "^0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "@dsh-plugin/dsh-context-menu",
+    "name": "DSH Context Menu",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Adds Ask agent to the right-click menu over settled agent output; the selection enters the composer as a quote."
+      },
+      {
+        "language": "zh-CN",
+        "content": "在已完成的 agent 输出上右键时新增「询问agent」，将选中文本以引用形式插入输入框。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-context-menu",
+      "repository": "https://github.com/dsh-plugins/dsh-context-menu",
+      "issues": "https://github.com/dsh-plugins/dsh-context-menu/issues"
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-dynamic-tools",
@@ -194,19 +236,13 @@
         "content": "要求模型先读取符合配置的 SKILL，再使用其他工具。已读状态在当前会话内持续至下一次成功的上下文压缩。"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-force-read-skill",
       "repository": "https://github.com/dsh-plugins/dsh-force-read-skill",
       "issues": "https://github.com/dsh-plugins/dsh-force-read-skill/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.43575304991"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-git-sidebar",
@@ -221,19 +257,13 @@
         "content": "在右侧栏新增 Git 面板，直接管理会话工作目录所在的仓库：分支与上游状态、按文件或分组暂存、带差异视图的提交、提交历史泳道图、分支切换、储藏、fetch/pull/push，以及逐区冲突解决。"
       }
     ],
-    "support_versions": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-git-sidebar",
       "repository": "https://github.com/dsh-plugins/dsh-git-sidebar",
       "issues": "https://github.com/dsh-plugins/dsh-git-sidebar/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45572825995"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-gradle-tasks",
@@ -248,11 +278,80 @@
         "content": "在 DSH 右侧边栏浏览当前 Gradle 项目的全部任务，按声明的 group 分文件夹展示；双击任务即可用项目 wrapper 和选定的 JDK 运行，输出实时回传到面板终端。"
       }
     ],
-    "support_versions": "[0.2.2-rc.2,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-gradle-tasks",
       "repository": "https://github.com/dsh-plugins/dsh-gradle-tasks",
       "issues": "https://github.com/dsh-plugins/dsh-gradle-tasks/issues"
+    },
+    "relationship": []
+  },
+  {
+    "id": "@dsh-prism/dsh-im-gateway",
+    "name": "DSH IM Gateway",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Connect Prism to seven messaging channels for private conversations, proactive replies, and task status updates."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜即时消息网关：连接七种即时通讯渠道，将私聊映射到持久对话并投递主动回复与任务状态。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-im-gateway",
+      "repository": "https://github.com/dsh-plugins/dsh-im-gateway",
+      "issues": "https://github.com/dsh-plugins/dsh-im-gateway/issues"
+    },
+    "relationship": [
+      {
+        "type": "dependency",
+        "id": "@dsh-prism/dsh-orchestrator",
+        "versions": "^0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "@dsh-plugin/dsh-image-annotate",
+    "name": "DSH Image Annotate",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Annotation pen for the DeepSeek Harness image lightbox: draw, label, drag or edit marks, and send the annotated PNG directly into the composer."
+      },
+      {
+        "language": "zh-CN",
+        "content": "给 DeepSeek Harness 图片预览加一支画笔：画框标注、文字说明、随时拖动修改，并一键把标注 PNG 加入输入框发给模型。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-image-annotate",
+      "repository": "https://github.com/dsh-plugins/dsh-image-annotate",
+      "issues": "https://github.com/dsh-plugins/dsh-image-annotate/issues"
+    },
+    "relationship": []
+  },
+  {
+    "id": "@dsh-plugin/dsh-inline-shell",
+    "name": "DSH Inline Shell",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Run a shell command from the conversation: a prompt starting with ! executes locally and its command and output enter the same conversation."
+      },
+      {
+        "language": "zh-CN",
+        "content": "行内 Shell（!）：在输入框发送以 ! 开头的消息，直接在当前对话工作区执行本地命令，并将命令及输出写入同一对话记录。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-inline-shell",
+      "repository": "https://github.com/dsh-plugins/dsh-inline-shell",
+      "issues": "https://github.com/dsh-plugins/dsh-inline-shell/issues"
     },
     "relationship": []
   },
@@ -269,38 +368,11 @@
         "content": "提供 GPT-6.2 Responses 主会话指令历史兼容、提供方默认推理强度和模型卡片原生工具路由开关。"
       }
     ],
-    "support_versions": "[0.2.2-rc.2,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-llm-enhancement",
       "repository": "https://github.com/dsh-plugins/dsh-llm-enhancement",
       "issues": "https://github.com/dsh-plugins/dsh-llm-enhancement/issues"
-    },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45136353623"
-      }
-    ]
-  },
-  {
-    "id": "@dsh-plugin/dsh-loader",
-    "name": "DSH Loader",
-    "description": [
-      {
-        "language": "en-US",
-        "content": "A version-aware runtime compatibility shim that keeps third-party plugins working unchanged across dsh upgrades"
-      },
-      {
-        "language": "zh-CN",
-        "content": "版本感知的运行时兼容层，让第三方插件在 dsh 升级后无需修改即可继续工作"
-      }
-    ],
-    "support_versions": "[0.1.5,)",
-    "urls": {
-      "homepage": "https://github.com/dsh-plugins/dsh-loader",
-      "repository": "https://github.com/dsh-plugins/dsh-loader",
-      "issues": "https://github.com/dsh-plugins/dsh-loader/issues"
     },
     "relationship": []
   },
@@ -317,7 +389,7 @@
         "content": "保护思考翻译的 Markdown 格式，支持流式翻译，兼容官方翻译及 dsh-auxiliary 模型选择。"
       }
     ],
-    "support_versions": ">=0.2.2-alpha.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-markdown-translation",
       "repository": "https://github.com/dsh-plugins/dsh-markdown-translation",
@@ -326,15 +398,79 @@
     "relationship": [
       {
         "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45572825995"
-      },
-      {
-        "type": "dependency",
         "id": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
-        "versions": ">=0.2.2-alpha.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0"
+        "versions": "^0.3.0-rc.3"
       }
     ]
+  },
+  {
+    "id": "@dsh-prism/dsh-memory",
+    "name": "DSH Memory",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Store and retrieve Prism memories across workspaces in the same DSH profile using SQLite and local or remote embeddings."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜记忆：通过 SQLite 与本地或远程向量检索，在同一 DSH 配置档的工作区之间保存与查找记忆。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-memory",
+      "repository": "https://github.com/dsh-plugins/dsh-memory",
+      "issues": "https://github.com/dsh-plugins/dsh-memory/issues"
+    },
+    "relationship": []
+  },
+  {
+    "id": "@dsh-prism/dsh-mesh-node",
+    "name": "DSH Mesh Node",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Authenticate peer devices and delegate Prism tasks over encrypted WebRTC DataChannels as remote DSH subagents."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜 Mesh 节点：认证对端设备并通过加密通道将远程 DSH 会话作为子代理执行，回传任务进度。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-mesh-node",
+      "repository": "https://github.com/dsh-plugins/dsh-mesh-node",
+      "issues": "https://github.com/dsh-plugins/dsh-mesh-node/issues"
+    },
+    "relationship": [
+      {
+        "type": "dependency",
+        "id": "@dsh-prism/dsh-orchestrator",
+        "versions": "^0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "@dsh-plugin/dsh-minecraft-gametest",
+    "name": "DSH Minecraft GameTest",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Minecraft Java MCP controls, test recording, and NeoForge replay for DeepSeek Harness."
+      },
+      {
+        "language": "zh-CN",
+        "content": "连接 Minecraft Java 版、获取游戏截图并录制和重放 NeoForge 测试的 MCP 插件。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-minecraft-gametest",
+      "repository": "https://github.com/dsh-plugins/dsh-minecraft-gametest",
+      "issues": "https://github.com/dsh-plugins/dsh-minecraft-gametest/issues"
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-mode-builder",
@@ -349,19 +485,13 @@
         "content": "在插件配置页从标准、极简、PTC、创造或任意既有模式派生自定义 Agent 模式：勾选要保留的工具与 SKILL，新建会话时直接选用。"
       }
     ],
-    "support_versions": ">=0.2.2-rc.1 <0.3.0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-mode-builder",
       "repository": "https://github.com/dsh-plugins/dsh-mode-builder",
       "issues": "https://github.com/dsh-plugins/dsh-mode-builder/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.43473963317"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-model-prompt",
@@ -376,7 +506,7 @@
         "content": "按当前模型匹配提示词文件并向系统提示词注入专用指导，切换模型时替换头部而不是追加过期内容。"
       }
     ],
-    "support_versions": ">=0.2.0-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-model-prompt",
       "repository": "https://github.com/dsh-plugins/dsh-model-prompt",
@@ -397,19 +527,13 @@
         "content": "为 DeepSeek Harness 输入框提供四种模型选择器样式，支持搜索模型、选择推理强度和带动效的 Ultra 团队协作档位。"
       }
     ],
-    "support_versions": "[0.2.2-rc.3,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-model-selector",
       "repository": "https://github.com/dsh-plugins/dsh-model-selector",
       "issues": "https://github.com/dsh-plugins/dsh-model-selector/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45160670240"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-monaco",
@@ -424,7 +548,7 @@
         "content": "在右侧边栏用 Monaco 打开工作区里的文本与代码文件，可直接编辑并保存，保存带版本守卫以防覆盖磁盘上的并发修改；同时向其他插件开放语言、高亮规则、主题、命令与动作的注册接口。"
       }
     ],
-    "support_versions": "[0.2.2-rc.2,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-monaco",
       "repository": "https://github.com/dsh-plugins/dsh-monaco",
@@ -445,19 +569,34 @@
         "content": "支持 User-Agent 改写、HTTP/CONNECT/SOCKS5 代理和请求重试。开发版新增可配置的 HTTP 与 pi-ai 响应空闲超时。"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-network-settings",
       "repository": "https://github.com/dsh-plugins/dsh-network-settings",
       "issues": "https://github.com/dsh-plugins/dsh-network-settings/issues"
     },
-    "relationship": [
+    "relationship": []
+  },
+  {
+    "id": "@dsh-plugin/dsh-nexus",
+    "name": "DSH Nexus",
+    "description": [
       {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-0"
+        "language": "en-US",
+        "content": "Register locally installed Codex, Claude Code, and Antigravity CLIs as native DSH LLM providers with live model/effort discovery and full Standard & PTC tool support."
+      },
+      {
+        "language": "zh-CN",
+        "content": "将本地安装的 Codex、Claude Code 与 Antigravity CLI 接入 DSH 原生模型选择与推理体系，兼容标准模式、PTC 模式与全部 DSH 工具。"
       }
-    ]
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-nexus",
+      "repository": "https://github.com/dsh-plugins/dsh-nexus",
+      "issues": "https://github.com/dsh-plugins/dsh-nexus/issues"
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-npm-mirror",
@@ -472,19 +611,61 @@
         "content": "在 DSH 添加插件菜单中编辑 npm 仓库名称、URL 和尝试顺序。"
       }
     ],
-    "support_versions": ">=0.2.2-rc.3 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-npm-mirror",
       "repository": "https://github.com/dsh-plugins/dsh-npm-mirror",
       "issues": "https://github.com/dsh-plugins/dsh-npm-mirror/issues"
     },
+    "relationship": []
+  },
+  {
+    "id": "@dsh-prism/dsh-orchestrator",
+    "name": "DSH Orchestrator",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Coordinate Prism conversations, project planners, and task executors across workspaces with enforced tool permissions."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜任务编排：管理交互、规划和执行会话，约束工具权限并跨工作区派发任务。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-orchestrator",
+      "repository": "https://github.com/dsh-plugins/dsh-orchestrator",
+      "issues": "https://github.com/dsh-plugins/dsh-orchestrator/issues"
+    },
     "relationship": [
       {
         "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45572825995"
+        "id": "@dsh-prism/dsh-workspace-registry",
+        "versions": "^0.3.0"
       }
     ]
+  },
+  {
+    "id": "@dsh-plugin/dsh-pack-plugin",
+    "name": "DSH Pack Plugin",
+    "description": [
+      {
+        "language": "en-US",
+        "content": "Native .dspack bundle manager for DeepSeek Harness: export/import packs, switch multiple profiles, browse pack market, and configure workspaces."
+      },
+      {
+        "language": "zh-CN",
+        "content": "DSH 整合包（.dspack）插件 bundle：支持 .dspack 导出/导入、多 profile 切换、市场浏览与工作区配置。"
+      }
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-pack-plugin",
+      "repository": "https://github.com/dsh-plugins/dsh-pack-plugin",
+      "issues": "https://github.com/dsh-plugins/dsh-pack-plugin/issues"
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-prompt-router",
@@ -499,19 +680,13 @@
         "content": "按 AGENTS.md / SKILL.md 的 YAML 头部规则、已绑定的自定义模式与运行时探测，为每个会话动态拼装系统提示词与工具白名单：pinned 规则固顶不截断，scoped 规则按字节预算裁剪，白名单外的工具由会话守卫拒绝。"
       }
     ],
-    "support_versions": ">=0.2.2-alpha.1",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-prompt-router",
       "repository": "https://github.com/dsh-plugins/dsh-prompt-router",
       "issues": "https://github.com/dsh-plugins/dsh-prompt-router/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.43494735845"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-rich-presence",
@@ -526,12 +701,13 @@
         "content": "在 Discord Rich Presence 中展示运行中智能体的活动、模型和 Token 用量，并在会话重放、恢复和压缩后保留统计数据。"
       }
     ],
-    "support_versions": ">=0.2.2-rc.2 <0.3.0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-rich-presence",
       "repository": "https://github.com/dsh-plugins/dsh-rich-presence",
       "issues": "https://github.com/dsh-plugins/dsh-rich-presence/issues"
-    }
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-session-tree",
@@ -546,19 +722,13 @@
         "content": "为官方 DSH 聊天提供树状会话：切换消息分支、原位编辑用户消息、撤回答复和待发送输入、重试助手回复。完整树独立保存，激活路径以官方会话格式导出。"
       }
     ],
-    "support_versions": "0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || >=0.2.3-alpha.2 <0.2.4-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-session-tree",
       "repository": "https://github.com/dsh-plugins/dsh-session-tree",
       "issues": "https://github.com/dsh-plugins/dsh-session-tree/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.45572825995"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-shell-select",
@@ -573,19 +743,13 @@
         "content": "选择每个智能体命令运行所用的 Shell——PowerShell、cmd、Git Bash、WSL、bash、zsh、fish 或 sh；支持自动探测、显式路径覆盖、逐 Shell 状态事实、固定自检，并在所选 Shell 无法被沙箱限制时于任何进程创建前拒绝执行。"
       }
     ],
-    "support_versions": "[0.2.2-0,0.3.0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-shell-select",
       "repository": "https://github.com/dsh-plugins/dsh-shell-select",
       "issues": "https://github.com/dsh-plugins/dsh-shell-select/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.41570953193"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-spellcheck-off",
@@ -600,7 +764,7 @@
         "content": "关闭 DSH Web 界面所有文本输入框的浏览器原生拼写检查，消除输入中文、代码、专有名词时出现的红色波浪下划线。"
       }
     ],
-    "support_versions": ">=0.2.0-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-spellcheck-off",
       "repository": "https://github.com/dsh-plugins/dsh-spellcheck-off",
@@ -621,7 +785,7 @@
         "content": "注册 subagent_status 观测子代理的工作摘要、上下文占用与模型路由，注册 subagent_control 对其执行压缩、切换模型、中断与唤醒。"
       }
     ],
-    "support_versions": "[0.2.2-rc.1,0.3.0-0)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-subagent-control",
       "repository": "https://github.com/dsh-plugins/dsh-subagent-control",
@@ -642,7 +806,7 @@
         "content": "在子代理工具说明之前注入可配置的子代理模型介绍，让模型在委派前就知道每个子代理模型擅长什么、适合在什么场景使用。"
       }
     ],
-    "support_versions": ">=0.2.0-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-subagent-intro",
       "repository": "https://github.com/dsh-plugins/dsh-subagent-intro",
@@ -663,19 +827,13 @@
         "content": "从原生子智能体列表打开 Codex、Claude Code 任务，在侧栏查看实时工具调用与中间输出，并在原生会话中继续发送消息。需启用对应的官方子智能体插件。"
       }
     ],
-    "support_versions": "[0.2.2-rc.3,0.2.3)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-subagent-panel",
       "repository": "https://github.com/dsh-plugins/dsh-subagent-panel",
       "issues": "https://github.com/dsh-plugins/dsh-subagent-panel/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-0"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-synapse",
@@ -690,19 +848,13 @@
         "content": "基于 DSH 驻留会话的 QQ 与 Discord 聊天桥接、GitHub PR/Issue 审查、本地混合记忆及 Skill 管理"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-synapse",
       "repository": "https://github.com/dsh-plugins/dsh-synapse",
       "issues": "https://github.com/dsh-plugins/dsh-synapse/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.41617773595"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-thought-buddy",
@@ -717,19 +869,34 @@
         "content": "在「Deep diving…」状态前插入动态小表情头像——GrokBot 风格 SVG 动画或 emoji 轮播"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-thought-buddy",
       "repository": "https://github.com/dsh-plugins/dsh-thought-buddy",
       "issues": "https://github.com/dsh-plugins/dsh-thought-buddy/issues"
     },
-    "relationship": [
+    "relationship": []
+  },
+  {
+    "id": "@dsh-prism/dsh-triggers",
+    "name": "DSH Triggers",
+    "description": [
       {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.42783642741"
+        "language": "en-US",
+        "content": "Schedule Prism conversation events and mount isolated TypeScript event providers for cron, sensor, and webhook signals."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜事件触发器：将定时任务、外部感知信号与隔离的自定义 TypeScript 事件投递到棱镜对话。"
       }
-    ]
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-triggers",
+      "repository": "https://github.com/dsh-plugins/dsh-triggers",
+      "issues": "https://github.com/dsh-plugins/dsh-triggers/issues"
+    },
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-ui-experience",
@@ -744,7 +911,7 @@
         "content": "让界面跟随系统 matugen 生成的 Material You 配色，并统一界面边框宽度，均可在设置行内开关。"
       }
     ],
-    "support_versions": ">=0.2.0-0",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-ui-experience",
       "repository": "https://github.com/dsh-plugins/dsh-ui-experience",
@@ -765,19 +932,13 @@
         "content": "通过本机浏览器提供 browser_web_search 和 browser_web_fetch，支持搜索结果校验、纯文本或 Markdown 提取，以及可选的持久化浏览器会话。"
       }
     ],
-    "support_versions": "[0.1.5,)",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-web-search",
       "repository": "https://github.com/dsh-plugins/dsh-web-search",
       "issues": "https://github.com/dsh-plugins/dsh-web-search/issues"
     },
-    "relationship": [
-      {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-0"
-      }
-    ]
+    "relationship": []
   },
   {
     "id": "@dsh-plugin/dsh-workspace-group",
@@ -792,18 +953,33 @@
         "content": "为 DSH 工作区创建可折叠分区，通过右键菜单或拖动归类；拖动时自动收起工作区会话列表，并保存分区和工作区归属。"
       }
     ],
-    "support_versions": ">=0.2.2-rc.3 <0.2.3",
+    "support_versions": "^0.3.0-rc.3",
     "urls": {
       "homepage": "https://github.com/dsh-plugins/dsh-workspace-group",
       "repository": "https://github.com/dsh-plugins/dsh-workspace-group",
       "issues": "https://github.com/dsh-plugins/dsh-workspace-group/issues"
     },
-    "relationship": [
+    "relationship": []
+  },
+  {
+    "id": "@dsh-prism/dsh-workspace-registry",
+    "name": "DSH Workspace Registry",
+    "description": [
       {
-        "type": "dependency",
-        "id": "@dsh-plugin/dsh-loader",
-        "versions": "^2.0.0-dev.43799314028"
+        "language": "en-US",
+        "content": "Register project folders, tool permissions, and worker nodes so Prism can find and resolve authorized workspaces."
+      },
+      {
+        "language": "zh-CN",
+        "content": "棱镜项目元数据注册表：索引授权项目的技术栈、节点与工具权限，并在宿主解析工作区。"
       }
-    ]
+    ],
+    "support_versions": "^0.3.0-rc.3",
+    "urls": {
+      "homepage": "https://github.com/dsh-plugins/dsh-workspace-registry",
+      "repository": "https://github.com/dsh-plugins/dsh-workspace-registry",
+      "issues": "https://github.com/dsh-plugins/dsh-workspace-registry/issues"
+    },
+    "relationship": []
   }
 ]

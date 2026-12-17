@@ -1,0 +1,21 @@
+{
+  "id": "@dsh-prism/dsh-memory",
+  "name": "DSH Memory",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "Store and retrieve Prism memories across workspaces in the same DSH profile using SQLite and local or remote embeddings."
+    },
+    {
+      "language": "zh-CN",
+      "content": "棱镜记忆：通过 SQLite 与本地或远程向量检索，在同一 DSH 配置档的工作区之间保存与查找记忆。"
+    }
+  ],
+  "support_versions": "^0.3.0-rc.3",
+  "urls": {
+    "homepage": "https://github.com/dsh-plugins/dsh-memory",
+    "repository": "https://github.com/dsh-plugins/dsh-memory",
+    "issues": "https://github.com/dsh-plugins/dsh-memory/issues"
+  },
+  "relationship": []
+}

@@ -11,7 +11,7 @@
       "content": "在 DSH 右侧边栏浏览当前 Gradle 项目的全部任务，按声明的 group 分文件夹展示；双击任务即可用项目 wrapper 和选定的 JDK 运行，输出实时回传到面板终端。"
     }
   ],
-  "support_versions": "[0.2.2-rc.2,0.3.0)",
+  "support_versions": "^0.3.0-rc.3",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-gradle-tasks",
     "repository": "https://github.com/dsh-plugins/dsh-gradle-tasks",
