@@ -11,7 +11,7 @@
       "content": "棱镜项目元数据注册表：索引授权项目的技术栈、节点与工具权限，并在宿主解析工作区。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-workspace-registry",
     "repository": "https://github.com/dsh-plugins/dsh-workspace-registry",

@@ -11,7 +11,7 @@
       "content": "在已完成的 agent 输出上右键时新增「询问agent」，将选中文本以引用形式插入输入框。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-context-menu",
     "repository": "https://github.com/dsh-plugins/dsh-context-menu",

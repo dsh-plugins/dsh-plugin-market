@@ -11,7 +11,7 @@
       "content": "在 DSH 添加插件菜单中编辑 npm 仓库名称、URL 和尝试顺序。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-npm-mirror",
     "repository": "https://github.com/dsh-plugins/dsh-npm-mirror",

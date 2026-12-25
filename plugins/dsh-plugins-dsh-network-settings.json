@@ -11,7 +11,7 @@
       "content": "支持 User-Agent 改写、HTTP/CONNECT/SOCKS5 代理和请求重试。开发版新增可配置的 HTTP 与 pi-ai 响应空闲超时。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-network-settings",
     "repository": "https://github.com/dsh-plugins/dsh-network-settings",

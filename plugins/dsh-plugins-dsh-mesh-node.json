@@ -11,7 +11,7 @@
       "content": "棱镜 Mesh 节点：认证对端设备并通过加密通道将远程 DSH 会话作为子代理执行，回传任务进度。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-mesh-node",
     "repository": "https://github.com/dsh-plugins/dsh-mesh-node",

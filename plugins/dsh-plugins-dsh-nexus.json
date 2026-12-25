@@ -11,7 +11,7 @@
       "content": "将本地安装的 Codex、Claude Code 与 Antigravity CLI 接入 DSH 原生模型选择与推理体系，兼容标准模式、PTC 模式与全部 DSH 工具。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-nexus",
     "repository": "https://github.com/dsh-plugins/dsh-nexus",

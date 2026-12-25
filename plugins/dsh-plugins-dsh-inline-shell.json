@@ -11,7 +11,7 @@
       "content": "行内 Shell（!）：在输入框发送以 ! 开头的消息，直接在当前对话工作区执行本地命令，并将命令及输出写入同一对话记录。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-inline-shell",
     "repository": "https://github.com/dsh-plugins/dsh-inline-shell",

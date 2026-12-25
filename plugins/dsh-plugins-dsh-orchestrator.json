@@ -11,7 +11,7 @@
       "content": "棱镜任务编排：管理交互、规划和执行会话，约束工具权限并跨工作区派发任务。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-orchestrator",
     "repository": "https://github.com/dsh-plugins/dsh-orchestrator",

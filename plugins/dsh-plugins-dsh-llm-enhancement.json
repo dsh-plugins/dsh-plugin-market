@@ -11,7 +11,7 @@
       "content": "提供 GPT-6.2 Responses 主会话指令历史兼容、提供方默认推理强度和模型卡片原生工具路由开关。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-llm-enhancement",
     "repository": "https://github.com/dsh-plugins/dsh-llm-enhancement",

@@ -11,7 +11,7 @@
       "content": "棱镜对话界面：在 DSH Web 应用中配置棱镜、跨项目对话、选择层级模型并查看折叠任务卡。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-concierge-ui",
     "repository": "https://github.com/dsh-plugins/dsh-concierge-ui",

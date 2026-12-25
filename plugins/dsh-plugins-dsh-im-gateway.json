@@ -11,7 +11,7 @@
       "content": "棱镜即时消息网关：连接七种即时通讯渠道，将私聊映射到持久对话并投递主动回复与任务状态。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-im-gateway",
     "repository": "https://github.com/dsh-plugins/dsh-im-gateway",

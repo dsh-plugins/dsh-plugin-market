@@ -11,7 +11,7 @@
       "content": "棱镜记忆：通过 SQLite 与本地或远程向量检索，在同一 DSH 配置档的工作区之间保存与查找记忆。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-memory",
     "repository": "https://github.com/dsh-plugins/dsh-memory",

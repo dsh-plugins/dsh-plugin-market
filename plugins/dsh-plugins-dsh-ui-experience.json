@@ -11,7 +11,7 @@
       "content": "让界面跟随系统 matugen 生成的 Material You 配色，并统一界面边框宽度，均可在设置行内开关。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-ui-experience",
     "repository": "https://github.com/dsh-plugins/dsh-ui-experience",

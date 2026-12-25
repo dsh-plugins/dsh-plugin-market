@@ -11,7 +11,7 @@
       "content": "在 Discord Rich Presence 中展示运行中智能体的活动、模型和 Token 用量，并在会话重放、恢复和压缩后保留统计数据。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-rich-presence",
     "repository": "https://github.com/dsh-plugins/dsh-rich-presence",

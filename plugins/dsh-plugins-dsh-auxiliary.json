@@ -11,7 +11,7 @@
       "content": "DeepSeek Harness 辅助模型插件"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-auxiliary",
     "repository": "https://github.com/dsh-plugins/dsh-auxiliary",

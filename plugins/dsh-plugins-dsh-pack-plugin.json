@@ -11,7 +11,7 @@
       "content": "DSH 整合包（.dspack）插件 bundle：支持 .dspack 导出/导入、多 profile 切换、市场浏览与工作区配置。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-pack-plugin",
     "repository": "https://github.com/dsh-plugins/dsh-pack-plugin",

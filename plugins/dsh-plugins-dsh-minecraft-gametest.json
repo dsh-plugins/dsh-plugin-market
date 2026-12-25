@@ -11,7 +11,7 @@
       "content": "连接 Minecraft Java 版、获取游戏截图并录制和重放 NeoForge 测试的 MCP 插件。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-minecraft-gametest",
     "repository": "https://github.com/dsh-plugins/dsh-minecraft-gametest",

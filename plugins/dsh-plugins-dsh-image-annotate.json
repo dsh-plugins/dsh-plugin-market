@@ -11,7 +11,7 @@
       "content": "给 DeepSeek Harness 图片预览加一支画笔：画框标注、文字说明、随时拖动修改，并一键把标注 PNG 加入输入框发给模型。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-image-annotate",
     "repository": "https://github.com/dsh-plugins/dsh-image-annotate",

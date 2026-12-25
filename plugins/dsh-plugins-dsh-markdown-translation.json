@@ -11,7 +11,7 @@
       "content": "保护思考翻译的 Markdown 格式，支持流式翻译，兼容官方翻译及 dsh-auxiliary 模型选择。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-markdown-translation",
     "repository": "https://github.com/dsh-plugins/dsh-markdown-translation",

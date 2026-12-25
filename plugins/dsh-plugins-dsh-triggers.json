@@ -11,7 +11,7 @@
       "content": "棱镜事件触发器：将定时任务、外部感知信号与隔离的自定义 TypeScript 事件投递到棱镜对话。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-triggers",
     "repository": "https://github.com/dsh-plugins/dsh-triggers",

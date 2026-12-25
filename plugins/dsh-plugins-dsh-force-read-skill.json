@@ -11,7 +11,7 @@
       "content": "要求模型先读取符合配置的 SKILL，再使用其他工具。已读状态在当前会话内持续至下一次成功的上下文压缩。"
     }
   ],
-  "support_versions": "^0.3.0-rc.3",
+  "support_versions": "^0.4.0-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-force-read-skill",
     "repository": "https://github.com/dsh-plugins/dsh-force-read-skill",
