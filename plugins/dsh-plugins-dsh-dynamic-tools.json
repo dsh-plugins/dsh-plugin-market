@@ -11,17 +11,11 @@
       "content": "会话首步之后冻结请求中的工具声明列表，之后出现的工具以对话尾部消息下发，中途的工具变化不再让已缓存的提示词前缀失效。"
     }
   ],
-  "support_versions": "[0.2.2-rc.2,0.3.0)",
+  "support_versions": "^0.4.1-alpha.1",
   "urls": {
     "homepage": "https://github.com/dsh-plugins/dsh-dynamic-tools",
     "repository": "https://github.com/dsh-plugins/dsh-dynamic-tools",
     "issues": "https://github.com/dsh-plugins/dsh-dynamic-tools/issues"
   },
-  "relationship": [
-    {
-      "type": "dependency",
-      "id": "@dsh-plugin/dsh-loader",
-      "versions": "^2.0.0-dev.43799314028"
-    }
-  ]
+  "relationship": []
 }
