@@ -1,0 +1,20 @@
+{
+  "id": "@beacon-ai-labs/dsh-explore",
+  "name": "DSH Explore",
+  "description": [
+    {
+      "language": "en-US",
+      "content": "DSH Explore is an interactive AI gallery by Beacon AI Labs. Find AI games, 3D scenes and interactive charts in chat, preview a project and use Remix to start your own version."
+    },
+    {
+      "language": "zh-CN",
+      "content": "在对话里搜索 Beacon AI Labs 的互动 AI 作品库 DSH Explore，试玩 AI 游戏、探索 3D 场景或操作交互图表。选中喜欢的作品，用 Remix 开启新对话，做自己的版本。"
+    }
+  ],
+  "support_versions": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2",
+  "urls": {
+    "homepage": "https://dshapp.ai/",
+    "repository": "https://github.com/beacon-ai-labs/dsh-explore",
+    "issues": "https://github.com/beacon-ai-labs/dsh-explore/issues"
+  }
+}
